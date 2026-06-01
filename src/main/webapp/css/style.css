@@ -1,0 +1,36 @@
+    body{
+        background-color: #f4f6f9;
+    }
+    .note-card{
+        background: #fffbe6;
+        border-left: 6px solid #ffc107;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: transform 0.2s;
+    }
+    .note-card:hover{
+        transform: scale(1.02);
+    }
+    .note-title{
+        color: #343a40;
+        font-weight: bold;
+    }
+    .note-date{
+        font-size: 0.85rem;
+        color: #6c757d;
+    }
+   .hero {
+	min-height: 80vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	gap: 20px;
+}
+
+.hero img {
+	max-width: 150px;
+}
+    
+    
